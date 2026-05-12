@@ -17,8 +17,8 @@ Currently building:
 
 ---
 
-<img src="https://github-readme-stats.vercel.app/api?username=xeffen07g&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Xeffen07G&show_icons=true&theme=tokyonight" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xeffen07g&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Xeffen07G&layout=compact&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=xeffen07g&theme=tokyonight" />
