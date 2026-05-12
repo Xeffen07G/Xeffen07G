@@ -22,3 +22,24 @@ Currently building:
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Xeffen07G&layout=compact&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=xeffen07g&theme=tokyonight" />
+
+---
+
+## Featured Projects
+
+### 🚀 Verixa AI Assistant
+Voice-enabled AI assistant with memory, streaming responses, and modern UI.
+
+### 🌐 Portfolio Website
+Personal portfolio showcasing projects, skills, and development work.
+
+### 🤖 RAG Chatbot
+AI chatbot using retrieval-augmented generation for contextual responses.
+
+---
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/sayak-das-460157287
+- Portfolio: (add your deployed portfolio link)
+- Email: sayakdas.slsn8cd@gmail.com
