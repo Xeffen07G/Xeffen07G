@@ -15,12 +15,10 @@ Currently building:
 - Git/GitHub
 - OpenAI APIs
 
-## Featured Projects
-- AI Assistant
-- Portfolio Website
-- RAG Chatbot
+---
 
-## Connect With Me
-LinkedIn
-Portfolio
-Email
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Xeffen07G&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Xeffen07G&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Xeffen07G&theme=tokyonight)
