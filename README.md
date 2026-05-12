@@ -41,5 +41,5 @@ AI chatbot using retrieval-augmented generation for contextual responses.
 ## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/sayak-das-460157287
-- Portfolio: (add your deployed portfolio link)
+- Portfolio: https://portfolio-lilac-tau-50.vercel.app
 - Email: sayakdas.slsn8cd@gmail.com
