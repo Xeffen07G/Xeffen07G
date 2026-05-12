@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Sayak Das 👋
 
-<!--
-**Xeffen07G/Xeffen07G** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Full-Stack Developer from India
 
-Here are some ideas to get you started:
+Currently building:
+- Voice AI Assistants
+- RAG Applications
+- Modern Web Apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- React
+- Node.js
+- Python
+- MongoDB
+- Git/GitHub
+- OpenAI APIs
+
+## Featured Projects
+- AI Assistant
+- Portfolio Website
+- RAG Chatbot
+
+## Connect With Me
+LinkedIn
+Portfolio
+Email
